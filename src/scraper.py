@@ -14,7 +14,7 @@ url = "https://www.list.am/category/60?n=1%2C2%2C3%2C4%2C5%2C6%2C7%2C8%2C9%2C10%
 base_path, query = url.split("?", 1)
 os.makedirs("../data", exist_ok=True)
 csv_path = "../data/apartments.csv"
-scraped_at = date.today().isoformat()   # например "2026-11-29"
+scraped_at = date.today().isoformat()
 print("scraping date:", scraped_at)
 bad_words = ["captcha", "recaptcha", "cloudflare", "just a moment", "unusual traffic", "are you a robot", "access denied"]
 rows = []
